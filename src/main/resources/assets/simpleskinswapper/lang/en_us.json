@@ -1,0 +1,37 @@
+{
+	"mkSkinWardrobe.title": "Simple Skin Swapper",
+	"mkSkinWardrobe.screen.carousel.title": "Skin Swapper",
+	"mkSkinWardrobe.screen.carousel.apply": "Apply",
+	"mkSkinWardrobe.screen.carousel.close": "Close",
+	"mkSkinWardrobe.screen.carousel.open_folder": "Open Skins Folder",
+	"mkSkinWardrobe.screen.carousel.no_skins": "No skins found. Add PNG files to .minecraft/skins/",
+	"mkSkinWardrobe.screen.carousel.skin_type.classic": "Classic",
+	"mkSkinWardrobe.screen.carousel.skin_type.slim": "Slim",
+	"mkSkinWardrobe.screen.carousel.type": "Type: %s",
+
+	"mkSkinWardrobe.config.title": "Simple Skin Swapper Config",
+	"mkSkinWardrobe.config.server_command": "Server Skin Command",
+	"mkSkinWardrobe.config.server_command.tooltip": "Command sent to the server when applying a skin. Leave empty to disable.",
+	"mkSkinWardrobe.config.server_command.for": "Command for: %s",
+	"mkSkinWardrobe.config.server_command.not_connected": "Connect to a server to configure its command.",
+	"mkSkinWardrobe.config.server_command.not_connected.line1": "Server skin command",
+	"mkSkinWardrobe.config.server_command.not_connected.line2": "After applying a skin, the mod sends",
+	"mkSkinWardrobe.config.server_command.not_connected.line3": "a command to the server to refresh your skin.",
+	"mkSkinWardrobe.config.server_command.not_connected.line4": "Connect to a server to configure it.",
+	"mkSkinWardrobe.config.save": "Save",
+
+	"mkSkinWardrobe.message.applying": "Applying skin...",
+	"mkSkinWardrobe.message.success": "Skin applied successfully!",
+	"mkSkinWardrobe.message.error": "Failed to apply skin: %s",
+	"mkSkinWardrobe.message.swap_in_progress": "A skin swap is already in progress.",
+	"mkSkinWardrobe.message.reconnect": "Skin uploaded to Mojang. Reconnect to the server to see the change.",
+	"mkSkinWardrobe.message.command_not_defined": "No command configured for %s. Reconnect to the server to see the change.",
+	"mkSkinWardrobe.message.command_pending": "Skin command sent to the server...",
+	"mkSkinWardrobe.message.command_retry": "Skin not yet updated on the server, retrying in %ss (attempt %s/%s)...",
+	"mkSkinWardrobe.message.command_success": "Skin successfully updated on the server!",
+	"mkSkinWardrobe.message.command_give_up": "Skin update failed after multiple attempts. Please try again later.",
+	"mkSkinWardrobe.message.command_timeout": "The skin command did not respond. The server may have an issue, or the mod may not be detecting the response. Try again later or reconnect to the server.",
+
+	"key.mkSkinWardrobe.open_carousel": "Open Skin Swapper",
+	"key.mkSkinWardrobe.open_wheel": "Open Skin Wheel"
+}

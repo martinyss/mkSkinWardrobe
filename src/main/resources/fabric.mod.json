@@ -1,0 +1,36 @@
+{
+	"schemaVersion": 1,
+	"id": "martinyss_skins",
+	"version": "1.0.0",
+
+	"name": "mk Skin Wardrobe",
+	"description": "SkinWardrobe mod for skinrestorer",
+
+	"authors": [
+		"Martinyss",
+		"Raconteur (mod base)"
+	],
+
+	"license": "LGPL-3.0-or-later",
+
+	"environment": "client",
+
+	"entrypoints": {
+		"main": [
+			"mk.mkSkinWardrobe.mkSkinWardrobe"
+		],
+		"client": [
+			"mk.mkSkinWardrobe.mkSkinWardrobeClient"
+		]
+	},
+
+	"mixins": [
+		"mkSkinWardrobe.mixins.json"
+	],
+
+	"depends": {
+		"fabricloader": ">=0.15",
+		"minecraft": ">=1.21.8",
+		"fabric-api": "*"
+	}
+}

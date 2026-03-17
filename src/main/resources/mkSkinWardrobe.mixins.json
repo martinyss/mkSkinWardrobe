@@ -1,0 +1,13 @@
+{
+	"required": true,
+	"package": "mk.mkSkinWardrobe.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [],
+	"client": [
+		"menu.MixinGameMenuScreen",
+		"network.MixinClientPlayNetworkHandler"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
